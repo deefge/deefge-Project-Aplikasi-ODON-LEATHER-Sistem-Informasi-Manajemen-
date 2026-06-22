@@ -1,0 +1,2 @@
+# deefge-Project-Aplikasi-ODON-LEATHER-Sistem-Informasi-Manajemen-
+Pengembangan sistem informasi operasional terpadu yang dirancang khusus untuk meningkatkan efisiensi alur kerja internal bisnis Odon Leather. Aplikasi ini mentransformasi proses bisnis yang sebelumnya manual menjadi sistem digital yang terpusat, mencakup modul presensi karyawan, manajemen inventaris, dan sistem kasir digital (Point of Sales)
